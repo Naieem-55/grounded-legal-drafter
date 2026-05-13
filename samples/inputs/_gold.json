@@ -1,0 +1,63 @@
+{
+  "case_id": "pearson_v_darby",
+  "documents": [
+    "complaint_clean.pdf",
+    "notice_clean.pdf",
+    "police_report_scan.pdf",
+    "witness_handwritten.png",
+    "contract_mixed.pdf"
+  ],
+  "fields": {
+    "case_number": "24-CV-00117",
+    "plaintiffs": [
+      "Jessica Pearson"
+    ],
+    "defendants": [
+      "Edward Darby"
+    ],
+    "monetary_amounts": [
+      "$4,500,000",
+      "$250,000",
+      "$7,800,000",
+      "$1,000,000",
+      "$25,000"
+    ]
+  },
+  "retrieval_questions": [
+    {
+      "q": "integration payment amount",
+      "expected_terms": [
+        "$4,500,000",
+        "Integration Payment"
+      ]
+    },
+    {
+      "q": "London arbitration exposure",
+      "expected_terms": [
+        "London",
+        "$7,800,000",
+        "arbitration"
+      ]
+    },
+    {
+      "q": "deposition date and location",
+      "expected_terms": [
+        "May 22, 2024",
+        "Specter Litt"
+      ]
+    },
+    {
+      "q": "witness names",
+      "expected_terms": [
+        "Donna Paulsen",
+        "Rachel Zane"
+      ]
+    },
+    {
+      "q": "filing date of complaint",
+      "expected_terms": [
+        "April 10, 2024"
+      ]
+    }
+  ]
+}

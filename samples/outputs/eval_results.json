@@ -1,0 +1,197 @@
+{
+  "ingestion": [
+    {
+      "file": "complaint_clean.pdf",
+      "doc_id": "56b8aeeb785b4fc3",
+      "pages": 1,
+      "chunks": 2,
+      "fields": {
+        "case_number": "24-CV-00117",
+        "court": "IN THE SUPERIOR COURT OF NEW YORK COUNTY\nJESSICA PEARSON",
+        "plaintiffs": [
+          "Jessica Pearson",
+          "Harvey R. Specter",
+          "YORK COUNTY\nJESSICA PEARSON",
+          "CONTRACT AND FRAUDULENT INDUCEMENT",
+          "PRAYER FOR RELIEF"
+        ],
+        "defendants": [
+          "Edward Darby"
+        ],
+        "attorneys": [
+          "Harvey R. Specter"
+        ],
+        "dates": [
+          "January 4, 2024",
+          "March 12, 2024",
+          "April 10, 2024"
+        ],
+        "monetary_amounts": [
+          "$4,500,000",
+          "$250,000",
+          "$7,800,000",
+          "$1,000,000"
+        ],
+        "filing_date": "January 4, 2024",
+        "document_kind": "complaint"
+      }
+    },
+    {
+      "file": "notice_clean.pdf",
+      "doc_id": "20e8d427f45b40dc",
+      "pages": 1,
+      "chunks": 1,
+      "fields": {
+        "case_number": "24-CV-00117",
+        "court": null,
+        "plaintiffs": [],
+        "defendants": [
+          "Edward Darby"
+        ],
+        "attorneys": [],
+        "dates": [
+          "May 22, 2024",
+          "January 1, 2024",
+          "March 15, 2024",
+          "April 28, 2024"
+        ],
+        "monetary_amounts": [],
+        "filing_date": "May 22, 2024",
+        "document_kind": "notice"
+      }
+    },
+    {
+      "file": "police_report_scan.pdf",
+      "doc_id": "4bffd4717cd34a1a",
+      "pages": 1,
+      "chunks": 0,
+      "fields": {
+        "case_number": null,
+        "court": null,
+        "plaintiffs": [],
+        "defendants": [],
+        "attorneys": [],
+        "dates": [],
+        "monetary_amounts": [],
+        "filing_date": null,
+        "document_kind": null
+      }
+    },
+    {
+      "file": "witness_handwritten.png",
+      "doc_id": "d3b3b8ab1a2a4abc",
+      "pages": 1,
+      "chunks": 0,
+      "fields": {
+        "case_number": null,
+        "court": null,
+        "plaintiffs": [],
+        "defendants": [],
+        "attorneys": [],
+        "dates": [],
+        "monetary_amounts": [],
+        "filing_date": null,
+        "document_kind": null
+      }
+    },
+    {
+      "file": "contract_mixed.pdf",
+      "doc_id": "4577d3e8ad5e49ca",
+      "pages": 2,
+      "chunks": 1,
+      "fields": {
+        "case_number": null,
+        "court": null,
+        "plaintiffs": [],
+        "defendants": [],
+        "attorneys": [],
+        "dates": [
+          "January 4, 2024"
+        ],
+        "monetary_amounts": [
+          "$4,500,000",
+          "$250,000"
+        ],
+        "filing_date": "January 4, 2024",
+        "document_kind": "contract"
+      }
+    }
+  ],
+  "retrieval": {
+    "per_question": [
+      {
+        "q": "integration payment amount",
+        "recall@1": 1.0,
+        "recall@5": 1.0,
+        "soft_recall@5": 1.0,
+        "mrr": 1.0,
+        "top_chunk_id": "4577d3e8_p1_eebcd96123"
+      },
+      {
+        "q": "London arbitration exposure",
+        "recall@1": 1.0,
+        "recall@5": 1.0,
+        "soft_recall@5": 1.0,
+        "mrr": 1.0,
+        "top_chunk_id": "56b8aeeb_p1_7d6ddf3fc4"
+      },
+      {
+        "q": "deposition date and location",
+        "recall@1": 1.0,
+        "recall@5": 1.0,
+        "soft_recall@5": 1.0,
+        "mrr": 1.0,
+        "top_chunk_id": "20e8d427_p1_018ef029ca"
+      },
+      {
+        "q": "witness names",
+        "recall@1": 0.0,
+        "recall@5": 0.0,
+        "soft_recall@5": 0.0,
+        "mrr": 0.0,
+        "top_chunk_id": "56b8aeeb_p1_7d6ddf3fc4"
+      },
+      {
+        "q": "filing date of complaint",
+        "recall@1": 0.0,
+        "recall@5": 1.0,
+        "soft_recall@5": 1.0,
+        "mrr": 0.333,
+        "top_chunk_id": "20e8d427_p1_018ef029ca"
+      }
+    ],
+    "mean_recall@1": 0.6,
+    "mean_recall@5": 0.8,
+    "mean_soft_recall@5": 0.8,
+    "mean_mrr": 0.667
+  },
+  "edit_loop": {
+    "v1_stats": {
+      "total_sentences": 12,
+      "unsupported_sentences": 0,
+      "insufficient_sections": 0,
+      "supported_ratio": 1.0
+    },
+    "v2_stats": {
+      "total_sentences": 13,
+      "unsupported_sentences": 0,
+      "insufficient_sections": 0,
+      "supported_ratio": 1.0
+    },
+    "v1_text_len": 2218,
+    "v2_text_len": 2202,
+    "edit_distance_v1_to_edited": 104,
+    "edit_distance_v2_to_edited": 0,
+    "banned_v1": 6,
+    "banned_v2": 0,
+    "required_header_v1": false,
+    "required_header_v2": true,
+    "draft_v1_id": "8a59e8a704234bc8",
+    "draft_v2_id": "3b63ed5d99c2494f"
+  },
+  "summary": {
+    "edit_distance_reduction": 104,
+    "banned_phrase_reduction": 6,
+    "header_acquired": true
+  }
+}

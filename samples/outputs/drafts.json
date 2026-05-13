@@ -1,0 +1,726 @@
+[
+  {
+    "draft_id": "8a59e8a704234bc8",
+    "case_id": "pearson_v_darby",
+    "body": {
+      "draft_id": "8a59e8a704234bc8",
+      "case_id": "pearson_v_darby",
+      "created_at": "2026-05-13T09:32:28.904031",
+      "draft_kind": "case_fact_summary",
+      "sections": [
+        {
+          "name": "parties",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "timeline",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "allegations",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "damages",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "key_documents",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "open_questions",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        }
+      ],
+      "metadata": {
+        "case_number": "24-CV-00117",
+        "fields_summary": "case_numbers: 24-CV-00117\nplaintiffs: CONTRACT AND FRAUDULENT INDUCEMENT; Harvey R. Specter; Jessica Pearson; PRAYER FOR RELIEF; YORK COUNTY\nJESSICA PEARSON\ndefendants: Edward Darby",
+        "used_rerank": false,
+        "mock_llm": true
+      }
+    }
+  },
+  {
+    "draft_id": "3b63ed5d99c2494f",
+    "case_id": "pearson_v_darby",
+    "body": {
+      "draft_id": "3b63ed5d99c2494f",
+      "case_id": "pearson_v_darby",
+      "created_at": "2026-05-13T09:32:29.362748",
+      "draft_kind": "case_fact_summary",
+      "sections": [
+        {
+          "name": "parties",
+          "sentences": [
+            {
+              "text": "This summary concerns Case No. 24-CV-00117.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_040d012d93",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    1411
+                  ],
+                  "text": "Pearson v. Darby \u2014 Complaint\nIN THE SUPERIOR COURT OF NEW YORK COUNTY\nJESSICA PEARSON, Plaintiff,\nv.\nEDWARD DARBY, Defendant.\nCase No. 24-CV-00117\nCOMPLAINT FOR BREACH OF CONTRACT AND FRAUDULENT INDUCEMENT\nPlaintiff Jessica Pearson, by and through her undersigned counsel, alleges as follows:\nPARTIES\n1. Plaintiff Jessica Pearson is a citizen of the State of New York, residing in New York County.\n2. Defendant Edward Darby is a citizen of the State of New York, residing in New York County.\nJURISDICTION AND VENUE\n3. This Court has jurisdiction over this action pursuant to N.Y. C.P.L.R. \u00a7 301.\n4. Venue is proper in this County because the contract at issue was executed and performed here.\nFACTS\n5. On January 4, 2024, the parties executed a written merger agreement (the \"Agreement\") providing\nfor the combination of Pearson Hardman with Darby International.\n6. The Agreement provided for an integration payment of $4,500,000 to Plaintiff upon closing.\n7. Defendant represented that Darby International held no undisclosed contingent liabilities exceeding\n$250,000, although Plaintiff possibly knew of a limited matter.\n8. On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "timeline",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "allegations",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "damages",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "key_documents",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "open_questions",
+          "sentences": [
+            {
+              "text": "On March 12, 2024, Plaintiff learned that Defendant concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.",
+              "evidence": [
+                {
+                  "chunk_id": "56b8aeeb_p1_7d6ddf3fc4",
+                  "doc_id": "56b8aeeb785b4fc3",
+                  "page": 1,
+                  "char_span": [
+                    1127,
+                    2028
+                  ],
+                  "text": "On March 12, 2024, Plaintiff learned that Defendant allegedly concealed a pending arbitration in\nLondon with an exposure of approximately $7,800,000.\n9. As a result, the integration payment was not made and Plaintiff suffered damages.\nCAUSES OF ACTION\nCOUNT I \u2014 Breach of Contract\n10. Defendant materially breached the Agreement by failing to disclose material liabilities.\nCOUNT II \u2014 Fraudulent Inducement\n11. Defendant knowingly induced Plaintiff to enter the Agreement by representations that may have\nbeen false.\nPRAYER FOR RELIEF\nPlaintiff respectfully prays for judgment against Defendant as follows:\na. Compensatory damages in the amount of $4,500,000;\nb. Punitive damages of not less than $1,000,000;\nc. Pre- and post-judgment interest;\nd. Costs and reasonable attorneys' fees;\ne. Such other relief as the Court deems just.\nDated: April 10, 2024\nAttorney for Plaintiff: Harvey R. Specter, Esq."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").",
+              "evidence": [
+                {
+                  "chunk_id": "4577d3e8_p1_eebcd96123",
+                  "doc_id": "4577d3e8ad5e49ca",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    733
+                  ],
+                  "text": "Pearson-Darby Merger Agreement\nMERGER AGREEMENT\nThis Merger Agreement (this \"Agreement\") is made and entered into as of January 4, 2024, by and\nbetween PEARSON HARDMAN LLP (\"Pearson\") and DARBY INTERNATIONAL (\"Darby\").\nRECITALS\nWHEREAS, the parties desire to combine their respective law practices under common ownership and\nmanagement;\nWHEREAS, each party has conducted such due diligence as it deems appropriate;\nNOW, THEREFORE, the parties agree as follows:\n1. INTEGRATION PAYMENT. Darby shall pay to Pearson the sum of $4,500,000 (the \"Integration\nPayment\") on the Closing Date.\n2. REPRESENTATIONS. Each party represents that, except as disclosed in Schedule 2, there are no\nundisclosed contingent liabilities exceeding $250,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        }
+      ],
+      "metadata": {
+        "case_number": "24-CV-00117",
+        "fields_summary": "case_numbers: 24-CV-00117\nplaintiffs: CONTRACT AND FRAUDULENT INDUCEMENT; Harvey R. Specter; Jessica Pearson; PRAYER FOR RELIEF; YORK COUNTY\nJESSICA PEARSON\ndefendants: Edward Darby",
+        "used_rerank": false,
+        "mock_llm": true
+      }
+    }
+  },
+  {
+    "draft_id": "3a6033fe5c684dd3",
+    "case_id": "smoke_case",
+    "body": {
+      "draft_id": "3a6033fe5c684dd3",
+      "case_id": "smoke_case",
+      "created_at": "2026-05-13T09:32:48.646299",
+      "draft_kind": "case_fact_summary",
+      "sections": [
+        {
+          "name": "parties",
+          "sentences": [
+            {
+              "text": "This summary concerns Case No. 24-CV-00117.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            },
+            {
+              "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "timeline",
+          "sentences": [
+            {
+              "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "allegations",
+          "sentences": [
+            {
+              "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "damages",
+          "sentences": [
+            {
+              "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "key_documents",
+          "sentences": [
+            {
+              "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        },
+        {
+          "name": "open_questions",
+          "sentences": [
+            {
+              "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.",
+              "evidence": [
+                {
+                  "chunk_id": "50b0c4ee_p1_79f9449b9a",
+                  "doc_id": "50b0c4ee18684804",
+                  "page": 1,
+                  "char_span": [
+                    0,
+                    290
+                  ],
+                  "text": "IN THE SUPERIOR COURT OF NEW YORK COUNTY.\nCase No. 24-CV-00117.\nPlaintiff: Jessica Pearson v. Defendant: Edward Darby.\nThe integration payment of $4,500,000 is at issue. Plaintiff claims that defendant breached the Agreement on March 12, 2024. The London arbitration exposure is $7,800,000."
+                }
+              ],
+              "supported": true,
+              "flags": []
+            }
+          ],
+          "insufficient_evidence": false,
+          "notes": []
+        }
+      ],
+      "metadata": {
+        "case_number": "24-CV-00117",
+        "fields_summary": "case_numbers: 24-CV-00117\nplaintiffs: Jessica Pearson\ndefendants: Edward Darby",
+        "used_rerank": false,
+        "mock_llm": true
+      }
+    }
+  }
+]
